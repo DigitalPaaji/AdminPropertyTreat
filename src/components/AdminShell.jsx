@@ -38,12 +38,12 @@ const navigation = [
 
     ],
   },
-  {
-    label: "CONFIGURATION",
-    items: [
-      { title: "Settings", href: "/dashboard/settings", icon: FiSettings },
-    ],
-  },
+  // {
+  //   label: "CONFIGURATION",
+  //   items: [
+  //     { title: "Settings", href: "/dashboard/settings", icon: FiSettings },
+  //   ],
+  // },
 ];
 
 export default function AdminShell({ children, admin }) {
