@@ -190,12 +190,12 @@ export default function RepeatableEditor({
             onChange={(v) => update(index, "image", v)}
           />
 
-          <GalleryEditor
+          {/* <GalleryEditor
             label="Service gallery"
             value={item.gallery || []}
             readOnly={readOnly}
             onChange={(v) => update(index, "gallery", v)}
-          />
+          /> */}
 
           <label className="flex items-center justify-between rounded-xl border border-[#eae8e3] p-4">
             <span className="text-sm font-medium text-[#403d39]">

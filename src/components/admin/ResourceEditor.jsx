@@ -103,9 +103,9 @@ const SERVICE_TABS = [
   { id: "media", label: "Media", icon: FiImage },
   { id: "card", label: "Card design", icon: FiImage },
   { id: "content", label: "Page content", icon: FiLayers },
-  { id: "projects", label: "Projects", icon: FiImage },
+  // { id: "projects", label: "Projects", icon: FiImage },
   { id: "related", label: "Related", icon: FiLink },
-  { id: "marketing", label: "CTA & SEO", icon: FiSearch },
+  // { id: "marketing", label: "CTA & SEO", icon: FiSearch },
   { id: "settings", label: "Settings", icon: FiSettings },
 ];
 
@@ -1038,22 +1038,22 @@ export default function ResourceEditor({
                 readOnly={readOnly}
                 onChange={(v) => update("image", v)}
               />
-              <MediaField
+              {/* <MediaField
                 label="Images main"
                 value={form.images?.main}
                 readOnly={readOnly}
                 onChange={(v) => updateNested("images", "main", v)}
-              />
+              /> */}
             </div>
 
-            <GalleryEditor
+            {/* <GalleryEditor
               label="Service image gallery"
               value={form.images?.gallery || []}
               readOnly={readOnly}
               onChange={(v) => updateNested("images", "gallery", v)}
-            />
+            /> */}
 
-            <div className="border-t border-[#eae8e3] pt-6">
+            {/* <div className="border-t border-[#eae8e3] pt-6">
               <h3 className="mb-4 text-sm font-semibold text-[#403d39]">
                 Hero content
               </h3>
@@ -1099,7 +1099,7 @@ export default function ResourceEditor({
                   onChange={(v) => updateNested("hero", "image", v)}
                 />
               </div>
-            </div>
+            </div> */}
           </Section>
         )}
 
@@ -1148,7 +1148,7 @@ export default function ResourceEditor({
         {/* SERVICE: CONTENT */}
         {resource === "services" && activeTab === "content" && (
           <>
-            <Section
+            {/* <Section
               title="Introduction section"
               description="Manage the introduction content on the service detail page."
               icon={FiFileText}
@@ -1171,7 +1171,7 @@ export default function ResourceEditor({
                 readOnly={readOnly}
                 onChange={(v) => updateNested("intro", "image", v)}
               />
-            </Section>
+            </Section> */}
 
             <Section
               title="Embedded services"
